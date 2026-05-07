@@ -315,6 +315,20 @@ The final test accuracy of **98.99%** shows that the selected model generalized 
 
 ---
 
+## What I Learned
+
+- **CNN architecture design**: how convolution, ReLU, pooling, flattening, and linear layers work together for image classification.
+- **Tensor shape tracking**: how image data changes from `[64, 1, 28, 28]` to `[64, 10]` as it moves through the model.
+- **Training vs validation vs testing**: how each dataset split has a separate role in building and evaluating the model.
+- **Early stopping and best model selection**: how validation loss can be used to stop training early and save the best checkpoint instead of using the final epoch.
+- **Model generalization**: how to compare training and validation performance to check whether the model is learning patterns or memorizing the training data.
+
+
+
+
+
+
+
 ## Visual Outputs
 
 The project generates visual outputs inside the `outputs/` folder.
